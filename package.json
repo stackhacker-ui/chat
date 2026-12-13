@@ -34,7 +34,7 @@
     "@nuxt/icon": "^2.6.5",
     "@nuxthub/core": "^0.10.15",
     "@nuxtjs/color-mode": "^4.2.0",
-    "@nuxtjs/mdc": "^0.23.4",
+    "@nuxtjs/mdc": "^0.23.5",
     "@vercel/blob": "^2.9.0",
     "@vueuse/core": "^14.4.0",
     "ai": "^6.0.345",
