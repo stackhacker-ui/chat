@@ -67,7 +67,7 @@
     "eslint": "^10.16.0",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.4.1",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.173.1"
   },
   "pnpm": {
     "overrides": {
