@@ -12,10 +12,10 @@ importers:
   .:
     dependencies:
       '@ai-sdk/gateway':
-        specifier: ^3.0.250
+        specifier: ^3.0.251
         version: 3.0.251(zod@4.6.7)
       '@ai-sdk/vue':
-        specifier: ^3.0.345
+        specifier: ^3.0.346
         version: 3.0.346(vue@3.5.46(typescript@5.9.3))(zod@4.6.7)
       '@iconify-json/logos':
         specifier: ^1.2.21
@@ -48,7 +48,7 @@ importers:
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.46(typescript@5.9.3))
       ai:
-        specifier: ^6.0.345
+        specifier: ^6.0.346
         version: 6.0.346(zod@4.6.7)
       class-variance-authority:
         specifier: ^0.7.1
