@@ -32,7 +32,7 @@
     "@iconify-json/simple-icons": "^1.2.107",
     "@libsql/client": "^0.18.0",
     "@nuxt/icon": "^2.6.5",
-    "@nuxthub/core": "^0.10.15",
+    "@nuxthub/core": "^0.10.16",
     "@nuxtjs/color-mode": "^4.2.0",
     "@nuxtjs/mdc": "^0.23.5",
     "@vercel/blob": "^2.9.0",
