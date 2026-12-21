@@ -28,7 +28,7 @@
     "@ai-sdk/gateway": "^3.0.255",
     "@ai-sdk/vue": "^3.0.350",
     "@iconify-json/logos": "^1.2.21",
-    "@iconify-json/lucide": "^1.2.167",
+    "@iconify-json/lucide": "^1.2.168",
     "@iconify-json/simple-icons": "^1.2.107",
     "@libsql/client": "^0.18.0",
     "@nuxt/icon": "^2.6.5",
